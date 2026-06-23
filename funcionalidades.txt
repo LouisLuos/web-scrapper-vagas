@@ -1,0 +1,12 @@
+Abre o navegador com Selenium e acessa a URL de busca de vagas
+
+Localiza os elementos da página — título da vaga, empresa, link 
+— usando o inspecionar elemento do Chrome pra achar os seletores CSS certos
+
+Cria um loop pra percorrer várias vagas na página
+
+Guarda os dados numa lista de dicionários
+
+Passa essa lista pro Pandas e exporta como CSV com to_csv()
+
+Trata os erros com try/except pra não quebrar se um elemento não carregar
